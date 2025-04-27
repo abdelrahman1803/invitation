@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Forever Ahmed & Toqa</title>
+  <link rel="shortcut icon" href="A&T icon.png" type="image/x-icon">
   <link rel="stylesheet" href="styles.css" />
   <link href="https://fonts.googleapis.com/css2?family=Lateef&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi&display=swap" rel="stylesheet" />
@@ -11,48 +12,62 @@
 </head>
 
 <body>
-  <!-- إضافة الموسيقى في الخلفية -->
-  <audio autoplay loop>
-    <source src="music.mp3" type="audio/mpeg">
-    Your browser does not support the audio element.
-  </audio>
-
-  <div class="basmala-container">
-    <img src="basmala.png" alt="بسم الله الرحمن الرحيم" class="basmala-image" />
-  </div>
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
 
   <div class="quran-verse animate">
-    <p class="verse">{وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ}</p>
+    <img src="basmala.png" alt="بسم الله الرحمن الرحيم" class="basmala-image" />
+    <p class="verse">
+      ﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا
+      لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ
+      إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ ﴾ [الروم: ٢١]
+    </p>
   </div>
+
+  <!-- <audio controls class="audio animate">
+    <source src="vidrado_em_voce.mp3" type="audio/mpeg">
+    your browser does not support the audio element.
+  </audio> -->
+
+  <!-- <div class="dancing-gif-strip animate"></div> -->
 
   <div class="image-container image-large animate">
     <img src="Ahmed&Toqa.png" alt="Ahmed & Toqa" />
   </div>
-  
+
   <div class="hero animate">
     <p>ندعوكم لمشاركتنا أجمل لحظات عمرنا ✨</p>
     <div class="countdown" id="countdown"></div>
   </div>
 
-  <div class="image-container animate">
-    <img src="bride.png" alt="كرتون عروسين" style="width: 100%; border-radius: 20px;" />
-  </div>
+  <script src="https://cdn.logwork.com/widget/countdown.js"></script>
+<a href="https://logwork.com/countdown-6fxc" class="countdown-timer" data-timezone="Africa/Cairo" data-date="2025-05-01 18:00" data-background="#79daf2" data-digitscolor="#ffffff" data-unitscolor="#333333">­</a>
 
-  <div class="details animate">
-    <h2>تفاصيل الفرح 🎉</h2>
-    <p>📍 القاعة: فيلا الماسة</p>
-    <p>🗓️ التاريخ: 1 مايو 2025 - الساعة 9 مساءً</p>
-    <a class="map-link" href="https://maps.app.goo.gl/oDbvLqLJ7N7ceaLV8" target="_blank">📍 افتح الخريطة</a>
-    <a class="calendar-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ahmed%20%26%20Tokka%20Wedding&dates=20250501T210000Z/20250501T230000Z&details=Wedding%20at%20C'est%20la%20vie&location=https://maps.app.goo.gl/nJETz9eTMVVDqMLH7" target="_blank">📅 أضف إلى التقويم</a>
-  </div>
+  <!-- Adding the details section -->
+  <section class="details-section">
+    <h2> تفاصيل الدعوة 🥳</h2>
+    <p>
+      <strong>📍 القاعة: </strong> فيلا الماسة
+    </p>
+    <p>
+      <strong>🗓️ التاريخ: </strong> 1 مايو 2025
+    </p>
+    <p>
+      <strong>⌚ الساعة: </strong> 7 مساءً
+    </p>
+
+    <a class="map-link" href="https://maps.app.goo.gl/oDbvLqLJ7N7ceaLV8" target="_blank">🗺️ افتح الموقع على الخريطة</a>
+    <a class="calendar-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ahmed%20%26%20Toqa%20Wedding&dates=20250501T210000Z/20250501T230000Z&details=Ahmed%20%26%20Toqa%20Wedding%20Celebration&location=فيلا%20الماسة" target="_blank">📅 سجل الميعاد!</a>
+  </section>
 
   <div class="footer">
-    <p>مع خالص حبنا 💕 – أحمد و تقى</p>
+    <p>مع كل حبنا 💕 – أحمد و تقى</p>
   </div>
 
-  <script>
+  <!-- <script>
     const countdown = document.getElementById("countdown");
-    const weddingDate = new Date("May 1, 2025 20:00:00").getTime();
+    const weddingDate = new Date("May 1, 2025 21:00:00").getTime();
 
     const updateCountdown = () => {
       const now = new Date().getTime();
@@ -75,10 +90,9 @@
         const boxTop = el.getBoundingClientRect().top;
         if (boxTop < triggerBottom) {
           el.classList.add("show");
-          // Confetti on reveal
           confetti({
-            particleCount: 3,  // أقل عدد من particles
-            spread: 40,        // spread أقل
+            particleCount: 5,
+            spread: 40,
             origin: { x: Math.random(), y: 0.3 }
           });
         }
@@ -94,6 +108,6 @@
         origin: { y: 0.6 }
       });
     });
-  </script>
+  </script> -->
 </body>
 </html>
